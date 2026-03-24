@@ -1,6 +1,6 @@
 # Challenge 06 — The Network Gateway
 
-**Flag:** `SS{n0d3_06_n3tw0rk_g4t3}`  
+**Flag:** `SS{n0d3_06_n3tw0rk_gw}`  
 **Category:** Network | **Points:** 300
 
 ## Solution
@@ -18,4 +18,4 @@ The real flag is hidden using **TCP Sequence Number Steganography**.
 4. Do `ISN % 256` → this gives you an ASCII character code.
 5. Convert all the character codes to text.
 
-**Flag:** `SS{n0d3_06_n3tw0rk_g4t3}`
+**Flag:** `SS{n0d3_06_n3tw0rk_gw}`

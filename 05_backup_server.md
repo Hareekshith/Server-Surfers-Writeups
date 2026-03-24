@@ -1,6 +1,6 @@
 # Challenge 05 — The Backup Server
 
-**Flag:** `SS{n0d3_05_b4ckup_1nf0}`  
+**Flag:** `SS{n0d3_05_b4ckup_p1v0t}`  
 **Category:** Cryptography | **Points:** 250
 
 ## Description
@@ -16,4 +16,4 @@ To bypass automated solvers, there is a fake command injected: `echo "Backup Che
 The correct approach involves:
 1. Re-assembling the split Base64 strings across the separate `echo` statements.
 2. Writing a bash script to brute-force the decryption password `admin0000` to `admin9999` using `openssl`.
-3. The successful decryption yields the flag: `SS{n0d3_05_b4ckup_1nf0}`.
+3. The successful decryption yields the flag: `SS{n0d3_05_b4ckup_p1v0t}`.
