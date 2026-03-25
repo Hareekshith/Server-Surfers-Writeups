@@ -1,6 +1,6 @@
 # Challenge 11 — The Rogue Binary
 
-**Flag:** `SS{n0d3_11_b1n4ry}`  
+**Flag:** `SS{n0d3_11_r0gu3_b1n4ry}`  
 **Category:** Reverse Engineering | **Points:** 750
 
 ## Solution
@@ -11,4 +11,4 @@
 2. **Find the cipher:** Open in Ghidra/IDA. Locate the main loop — it runs a 4-round Feistel-like XOR cipher over an encrypted byte array using the constant `0xDEADBEEFCAFEBABE`.
 3. **Decrypt:** Script the inverse Feistel rounds to decrypt the array.
 
-**Flag:** `SS{n0d3_11_b1n4ry}`
+**Flag:** `SS{n0d3_11_r0gu3_b1n4ry}`
