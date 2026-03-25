@@ -29,7 +29,7 @@ The challenges are designed to be completed in sequence, representing the attack
 
 ## How to use this repository
 
-Each [.md](cci:7://file:///home/htarizzs/Github/Server-Surfers/public/writeups/03_persistence.md:0:0-0:0) file in this repository corresponds directly to a challenge. Inside, you will find:
+Each .md file in this repository corresponds directly to a challenge. Inside, you will find:
 - The **Challenge Description**
 - The **Target Flag**
 - The **Exact Solution Path**, including necessary filters, commands, and decryption steps to organically retrieve the flag.

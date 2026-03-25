@@ -1,6 +1,6 @@
 # Challenge 12 — The Cryptographic Oracle
 
-**Flag:** `SS{n0d3_12_0r4cl3_m45t3r}`  
+**Flag:** `SS{n0d3_12_0r4cl3_m4st3r}`  
 **Category:** Cryptography | **Points:** 1000
 
 ## Solution
@@ -13,4 +13,4 @@ Connect to the oracle server (`nc <host> 13370`) and solve 3 stages:
 2. **Stage 2 — Discrete Log (Pohlig-Hellman):** The server gives you `g`, `A`, and `p` (a smooth prime). Solve `g^a ≡ A (mod p)` for `a` using Pohlig-Hellman (e.g., with SageMath's `discrete_log`).
 3. **Stage 3 — Final Decrypt:** Submit both values. The server combines them into a SHA-256 AES-128 key and returns the decrypted flag.
 
-**Flag:** `SS{n0d3_12_0r4cl3_m45t3r}`
+**Flag:** `SS{n0d3_12_0r4cl3_m4st3r}`
